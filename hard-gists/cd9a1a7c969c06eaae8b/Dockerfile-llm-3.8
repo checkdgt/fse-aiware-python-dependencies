@@ -1,0 +1,15 @@
+# FROM is the found expected Python version
+FROM python:3.8
+# Set the working directory to /app
+WORKDIR /app
+# Add install commands for all of the python modules
+RUN ["pip","install","--upgrade","pip"]
+RUN ["pip","install","--trusted-host","pypi.python.org","--default-timeout=100","django==4.2.29"]
+RUN ["pip","install","--trusted-host","pypi.python.org","--default-timeout=100","six==1.17.0"]
+RUN ["pip","install","--trusted-host","pypi.python.org","--default-timeout=100","django-haystack==3.2.dev0"]
+RUN ["pip","install","--trusted-host","pypi.python.org","--default-timeout=100","elasticsearch==9.3.0"]
+RUN ["pip","install","--trusted-host","pypi.python.org","--default-timeout=100","requests==2.33.1"]
+# Copy the specified directory to /app
+COPY snippet.py /app
+# Run the specified python file
+CMD ["python", "/app/snippet.py"]

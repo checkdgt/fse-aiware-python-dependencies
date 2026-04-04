@@ -257,7 +257,8 @@ class PyPIQuery:
                     # if idx > 0: module_details += ", "
                     # module_details += f"{module['version']} ({module['date']})"
                     # module_details += f"{module['version']}"
-                    module_versions.append(module['version'])
+                    if re.match(r'^\d+(\.\d+)*$', module['version']):
+                        module_versions.append(module['version'])
                 # module_details += "]"
                 # if self.logging: print(module_details)
             

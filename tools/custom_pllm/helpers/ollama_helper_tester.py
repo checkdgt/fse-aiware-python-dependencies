@@ -8,7 +8,7 @@ from helpers.py_pi_query import PyPIQuery
 
 from langchain_core.messages import SystemMessage, HumanMessage
 
-from langchain_core.pydantic_v1 import BaseModel, Field
+from pydantic import BaseModel, Field
 from typing import Dict, List
 from langchain_core.output_parsers import JsonOutputParser
 
@@ -106,10 +106,10 @@ class OllamaHelper(OllamaHelperBase):
                 for idx, module in enumerate(modules):
                     versions = self.read_python_file(f"{self.base_modules}/{module}_{details['python_version']}.txt")
 
-                    tp = "Infer a possible working version of the '{module}' module for Python {python_version}.\nReturn the information with the format {format_instructions}"
+                    tp = "From the comma-separated list of available versions: '{version_details}' for the '{module}' module, select the LATEST version that is compatible with Python {python_version}.\nReturn the information with the format {format_instructions}"
                     pv = {"version_details": versions, "module": module, "python_version": details['python_version'], "format_instructions": parser.get_format_instructions()}
                     if self.rag:
-                        tp = "Given a comma separated list of '{version_details}', for the '{module}' module, from oldest to newest.\nSelect a recent version for us to use that isn't previously used: 'Previously used: {previous}, and return the information with the format {format_instructions}"
+                        tp = "Given a comma separated list of available versions: '{version_details}', for the '{module}' module, from oldest to newest.\nSelect the LATEST version for us to use that isn't previously used: 'Previously used: {previous}', and return the information with the format {format_instructions}"
                         pv = {"version_details": versions, "module": module, "previous": [], "format_instructions": parser.get_format_instructions()}
 
                     prompt = PromptTemplate(

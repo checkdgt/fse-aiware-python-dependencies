@@ -4,9 +4,9 @@ FROM python:2.7
 WORKDIR /app
 # Add install commands for all of the python modules
 RUN ["pip","install","--upgrade","pip"]
-RUN ["pip","install","--trusted-host","pypi.python.org","--default-timeout=100","appindicator==3.26.0"]
-RUN ["pip","install","--trusted-host","pypi.python.org","--default-timeout=100","tkinter==3.9.0"]
-RUN ["pip","install","--trusted-host","pypi.python.org","--default-timeout=100","urllib2==1.25.0"]
+RUN ["pip","install","--trusted-host","pypi.python.org","--default-timeout=100","appindicator==2.0.10"]
+RUN ["pip","install","--trusted-host","pypi.python.org","--default-timeout=100","gtk==3.24.29"]
+RUN ["pip","install","--trusted-host","pypi.python.org","--default-timeout=100","urllib2==4.0"]
 # Copy the specified directory to /app
 COPY snippet.py /app
 # Run the specified python file

@@ -116,9 +116,9 @@ class DockerHelper():
             if self.logging: print(decoded_line)
         
         if error_lines == "":
-            return True, ""
+            return True, "", "", ""
         else:
-            return False, error_lines
+            return False, "", error_lines, "BuildError"
 
     def delete_container(self):
         try:
