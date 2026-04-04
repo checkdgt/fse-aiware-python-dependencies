@@ -634,7 +634,7 @@ Traceback (most recent call last):
 """
     previous_versions = {'error_modules': {'django': ['1.9rc2']}}
 
-    versions = ollama_helper.pypi.read_python_file('cython', '2.7')
+    versions = ollama_helper.pypi.read_python_file('python', '2.7')
     print(versions)
 
     pass

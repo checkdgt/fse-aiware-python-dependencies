@@ -1,0 +1,236 @@
+---
+python_version: 2.7
+start_time: 1773782937.001187
+iterations:
+  iteration_1:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_2:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_3:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_4:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_5:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_6:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_7:
+    - python_module: {}
+    - error_type: None
+    - error: |
+         ---\u003e 68e7be49c28c\n"}
+        Step 2/5  WORKDIR /app"}
+        \n"}
+         ---\u003e Using cache\n"}
+         ---\u003e 7688a27ae48c\n"}
+        Step 3/5  RUN [\"pip\",\"install\",\"--upgrade\",\"pip\"]"}
+        \n"}
+         ---\u003e Using cache\n"}
+         ---\u003e b98cec2b7e1b\n"}
+        Step 4/5  COPY snippet.py /app"}
+        \n"}
+        {"error""COPY failed file not found in build context or excluded by .dockerignore stat snippet.py file does not exist","errorDetail"{"message""COPY failed file not found in build context or excluded by .dockerignore stat snippet.py file does not exist
+  iteration_8:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_9:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_10:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+end_time: 1773782937.8818858
+total_time: 0.8806986808776855---
+python_version: 2.7
+start_time: 1774295778.108484
+iterations:
+  iteration_1:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_2:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_3:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_4:
+    - python_module: {}
+    - error_type: None
+    - error: |
+         ---\u003e Using cache\n"}
+         ---\u003e 0f9c205411f8\n"}
+        Step 4/5  COPY snippet.py /app"}
+        \n"}
+        {"error""COPY failed file not found in build context or excluded by .dockerignore stat snippet.py file does not exist","errorDetail"{"message""COPY failed file not found in build context or excluded by .dockerignore stat snippet.py file does not exist
+  iteration_5:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_6:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_7:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_8:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_9:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_10:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+end_time: 1774295779.621507
+total_time: 1.5130228996276855---
+python_version: 2.7
+start_time: 1774897759.2362723
+iterations:
+  iteration_1:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_2:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_3:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_4:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_5:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_6:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_7:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_8:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_9:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_10:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+end_time: 1774897760.698594
+total_time: 1.4623217582702637---
+python_version: 2.7
+start_time: 1774898735.7883615
+iterations:
+  iteration_1:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_2:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_3:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_4:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_5:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_6:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_7:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_8:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_9:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+  iteration_10:
+    - python_module: {}
+    - error_type: None
+    - error: |
+        {"error":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist","errorDetail":{"message":"COPY failed: file not found in build context or excluded by .dockerignore: stat snippet.py: file does not exist"}}
+end_time: 1774898737.3522058
+total_time: 1.5638442039489746
